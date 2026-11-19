@@ -14,6 +14,13 @@
 - `quality` n'est jamais négative.
 - `quality` ne dépasse jamais 50 (sauf Sulfuras, qui est à 80).
 
+| Jour | `sellIn` en fin de jour | `quality` en fin de jour | `sellIn` en fin de jour |
+| ---- | ----------------------- | ------------------------ | ----------------------- |
+| 1    | 11                      | 21 (+1)                  | `10                     |
+| 2    | 10                      | 23 (+2)                  | 9                       |
+| 3    | 9                       | 25 (+2)                  | 8                       |
+
+
 ### Plus tard (séance 2)
 
 - Conjured : -2 par jour, -4 après la date (deux fois plus vite qu'un objet normal).
