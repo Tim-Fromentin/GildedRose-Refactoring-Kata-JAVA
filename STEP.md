@@ -8,16 +8,16 @@ On ne refactore **rien** tant que les tests ne couvrent pas toutes les règles.
 ### 1. Mise en place
 - [X] Projet ouvert dans IntelliJ, lancé avec Maven (`mvn test` dans le terminal)
 - [X] `.gitignore` : `target/`, `.idea/`, `*.iml`
-- [ ] Le test `foo` (ligne 14 de `GildedRoseTest`) passe au vert, en corrigeant au bon endroit
+- [X] Le test `foo` (ligne 14 de `GildedRoseTest`) passe au vert, en corrigeant au bon endroit
 - [X] AssertJ ajouté dans le `pom.xml` (scope test)
-- [ ] Premier commit
+- [X] Premier commit
 
 ### 2. Les règles
-- [ ] Lire `GildedRoseRequirements.md` (version française si dispo)
-- [ ] Le fermer et écrire de mémoire, dans `NOTES.md`, un tableau :
+- [X] Lire `GildedRoseRequirements.md` (version française si dispo)
+- [X] Le fermer et écrire de mémoire, dans `NOTES.md`, un tableau :
   type d'objet / effet sur `quality` chaque jour / ce qui change après `sellIn`
-- [ ] Rouvrir les règles et compléter ce qui manquait
-- [ ] Bien noter : interdit de modifier la classe `Item`. Les objets Conjured, c'est pour plus tard
+- [X] Rouvrir les règles et compléter ce qui manquait
+- [X] Bien noter : interdit de modifier la classe `Item`. Les objets Conjured, c'est pour plus tard
 
 ### 3. Dérouler le code à la main
 - [ ] Tableau valeur par valeur dans `NOTES.md` : un Backstage pass avec `sellIn = 11`, `quality = 20`, sur 3 jours
