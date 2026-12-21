@@ -32,18 +32,18 @@ On ne refactore **rien** tant que les tests ne couvrent pas toutes les règles.
 - [X] `quality` jamais au-dessus de 50
 - [X] Sulfuras : rien ne bouge
 - [X] Backstage passes : +1, +2 (≤ 10 jours), +3 (≤ 5 jours), 0 après le concert
-- [ ] Bornes des Backstage passes : `sellIn` = 11, 10, 6, 5, 1, 0
-- [ ] Valeurs attendues prises **dans les règles**, pas dans le code
-- [ ] Si le code et les règles ne sont pas d'accord : le noter dans `NOTES.md`
+- [X] Bornes des Backstage passes : `sellIn` = 11, 10, 6, 5, 1, 0
+- [X] Valeurs attendues prises **dans les règles**, pas dans le code
+- [X] Si le code et les règles ne sont pas d'accord : le noter dans `NOTES.md`
 
 ### 5. Commits
-- [ ] Un commit par groupe de tests, préfixe `test:`, ~70 caractères max
-- [ ] Dépôt poussé sur GitHub, lien envoyé pour revue
+- [X] Un commit par groupe de tests, préfixe `test:`, ~70 caractères max
+- [X] Dépôt poussé sur GitHub, lien envoyé pour revue
 
 ### C'est réussi si
-- [ ] Tous les tests sont verts **sans avoir touché à `GildedRose.java`**
-- [ ] Au moins un test par type d'objet, bornes des Backstage passes couvertes
-- [ ] Je sais dire quelle partie du code est la plus risquée à modifier
+- [X] Tous les tests sont verts **sans avoir touché à `GildedRose.java`**
+- [X] Au moins un test par type d'objet, bornes des Backstage passes couvertes
+- [X] Je sais dire quelle partie du code est la plus risquée à modifier
 
 ### Journal (2 min, sans regarder mes notes)
 - [ ] Une ligne dans le tableau « Journal » du plan
