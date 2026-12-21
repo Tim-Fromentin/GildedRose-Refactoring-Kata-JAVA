@@ -14,9 +14,9 @@
 - `quality` n'est jamais négative.
 - `quality` ne dépasse jamais 50 (sauf Sulfuras, qui est à 80).
 
-| Jour | `sellIn` en fin de jour | `quality` en fin de jour | `sellIn` en fin de jour |
+| Jour | `sellIn` en début de jour | `quality` en fin de jour | `sellIn` en fin de jour |
 | ---- | ----------------------- | ------------------------ | ----------------------- |
-| 1    | 11                      | 21 (+1)                  | `10                     |
+| 1    | 11                      | 21 (+1)                  | 10                     |
 | 2    | 10                      | 23 (+2)                  | 9                       |
 | 3    | 9                       | 25 (+2)                  | 8                       |
 

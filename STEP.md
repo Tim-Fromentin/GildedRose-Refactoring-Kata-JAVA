@@ -20,9 +20,9 @@ On ne refactore **rien** tant que les tests ne couvrent pas toutes les règles.
 - [X] Bien noter : interdit de modifier la classe `Item`. Les objets Conjured, c'est pour plus tard
 
 ### 3. Dérouler le code à la main
-- [ ] Tableau valeur par valeur dans `NOTES.md` : un Backstage pass avec `sellIn = 11`, `quality = 20`, sur 3 jours
+- [X] Tableau valeur par valeur dans `NOTES.md` : un Backstage pass avec `sellIn = 11`, `quality = 20`, sur 3 jours
   (par quels `if` je passe, et les valeurs à la sortie de chaque jour)
-- [ ] Vérifier avec la TexttestFixture si besoin
+- [X] Vérifier avec la TexttestFixture si besoin
 
 ### 4. Tests de caractérisation (AssertJ, un test par cas, noms explicites)
 - [ ] Objet normal avant la date : `quality` -1, `sellIn` -1
