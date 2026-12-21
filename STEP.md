@@ -28,7 +28,7 @@ On ne refactore **rien** tant que les tests ne couvrent pas toutes les règles.
 - [X] Objet normal avant la date : `quality` -1, `sellIn` -1
 - [X] Objet normal après la date : `quality` -2
 - [X] `quality` jamais négative
-- [ ] Aged Brie : `quality` augmente
+- [X] Aged Brie : `quality` augmente
 - [ ] `quality` jamais au-dessus de 50
 - [ ] Sulfuras : rien ne bouge
 - [ ] Backstage passes : +1, +2 (≤ 10 jours), +3 (≤ 5 jours), 0 après le concert
