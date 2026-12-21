@@ -34,4 +34,16 @@ class GildedRoseTest {
         assertThat(app.items[0].quality).isEqualTo(19);
     }
 
+
+    @Test
+    void testNormalObjectLosesQualityTwiceAsFastAfterDate(){
+        Item[] items = new Item[] { new Item("Elixir of the Mongoose", 0, 20)};
+
+        GildedRose app = new GildedRose(items);
+        app.updateQuality();
+
+        assertThat(app.items[0].sellIn).isEqualTo(-1);
+        assertThat(app.items[0].quality).isEqualTo(18);
+    }
+
 }
