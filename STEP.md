@@ -30,7 +30,7 @@ On ne refactore **rien** tant que les tests ne couvrent pas toutes les règles.
 - [X] `quality` jamais négative
 - [X] Aged Brie : `quality` augmente
 - [X] `quality` jamais au-dessus de 50
-- [ ] Sulfuras : rien ne bouge
+- [X] Sulfuras : rien ne bouge
 - [ ] Backstage passes : +1, +2 (≤ 10 jours), +3 (≤ 5 jours), 0 après le concert
 - [ ] Bornes des Backstage passes : `sellIn` = 11, 10, 6, 5, 1, 0
 - [ ] Valeurs attendues prises **dans les règles**, pas dans le code
