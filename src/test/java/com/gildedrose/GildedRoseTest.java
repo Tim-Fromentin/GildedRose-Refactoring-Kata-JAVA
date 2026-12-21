@@ -46,4 +46,15 @@ class GildedRoseTest {
         assertThat(app.items[0].quality).isEqualTo(18);
     }
 
+    @Test
+    void testNormalObjectNeverHasNegativeQuality(){
+        Item[] items = new Item[] { new Item("Elixir of the Mongoose", 0, 1)};
+
+        GildedRose app = new GildedRose(items);
+        app.updateQuality();
+
+        assertThat(app.items[0].sellIn).isEqualTo(-1);
+        assertThat(app.items[0].quality).isEqualTo(0);
+    }
+
 }
