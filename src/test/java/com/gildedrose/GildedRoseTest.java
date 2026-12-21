@@ -67,4 +67,14 @@ class GildedRoseTest {
         assertThat(app.items[0].quality).isEqualTo(2);
     }
 
+    @Test
+    void testQualityOfAnObjectNeverExceedsFifty(){
+        Item[] items = new Item[] { new Item("Aged Brie", 21, 50)};
+
+        GildedRose app = new GildedRose(items);
+        app.updateQuality();
+
+        assertThat(app.items[0].quality).isEqualTo(50);
+    }
+
 }
