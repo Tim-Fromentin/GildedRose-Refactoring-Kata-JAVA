@@ -2,6 +2,7 @@ package com.gildedrose;
 
 import org.junit.jupiter.api.Test;
 
+import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 class GildedRoseTest {
@@ -21,6 +22,16 @@ class GildedRoseTest {
         app.updateQuality();
         app.updateQuality();
         app.updateQuality();
+    }
+    @Test
+    void testNormalObjectLoses1(){
+        Item[] items = new Item[] { new Item("Elixir of the Mongoose", 10, 20)};
+
+        GildedRose app = new GildedRose(items);
+        app.updateQuality();
+
+        assertThat(app.items[0].sellIn).isEqualTo(9);
+        assertThat(app.items[0].quality).isEqualTo(19);
     }
 
 }
