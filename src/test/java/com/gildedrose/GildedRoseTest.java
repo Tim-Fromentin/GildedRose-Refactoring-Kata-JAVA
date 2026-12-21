@@ -130,7 +130,7 @@ class GildedRoseTest {
 
     @Test
     void testBackstageObjectIncreasesByOneWhenSellInIsEleven(){
-        Item[] items = new Item[] { new Item("Backstage passes to a TAFKAL80ETC concert", 15, 20)};
+        Item[] items = new Item[] { new Item("Backstage passes to a TAFKAL80ETC concert", 11, 20)};
 
         GildedRose app = new GildedRose(items);
         app.updateQuality();
