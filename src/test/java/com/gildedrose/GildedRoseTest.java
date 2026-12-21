@@ -24,7 +24,7 @@ class GildedRoseTest {
         app.updateQuality();
     }
     @Test
-    void testNormalObjectLoses1(){
+    void testNormalObjectLosesOneQualityByDay(){
         Item[] items = new Item[] { new Item("Elixir of the Mongoose", 10, 20)};
 
         GildedRose app = new GildedRose(items);
