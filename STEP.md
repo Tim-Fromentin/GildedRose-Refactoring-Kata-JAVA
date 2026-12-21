@@ -25,8 +25,8 @@ On ne refactore **rien** tant que les tests ne couvrent pas toutes les règles.
 - [X] Vérifier avec la TexttestFixture si besoin
 
 ### 4. Tests de caractérisation (AssertJ, un test par cas, noms explicites)
-- [ ] Objet normal avant la date : `quality` -1, `sellIn` -1
-- [ ] Objet normal après la date : `quality` -2
+- [X] Objet normal avant la date : `quality` -1, `sellIn` -1
+- [X] Objet normal après la date : `quality` -2
 - [ ] `quality` jamais négative
 - [ ] Aged Brie : `quality` augmente
 - [ ] `quality` jamais au-dessus de 50
